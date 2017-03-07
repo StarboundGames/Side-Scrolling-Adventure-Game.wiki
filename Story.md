@@ -1,0 +1,1 @@
+You play as a villager who can start out in 3 different locations on the map and is on a mission to reunite the world. The story takes place after a great war destroyed 3 of the 4 kingdoms. 1 was Steampunk and utilized the power of steam. Another was very technologically advanced. And the 3rd utilized the power known as magic. The 4th combined all 3 of those [WIll FINISH LATER] 
