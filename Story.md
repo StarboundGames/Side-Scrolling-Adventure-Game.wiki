@@ -1,5 +1,1 @@
 You play as a villager who can start out in 3 different locations on the map and is on a mission to reunite the world. The story takes place after a great war destroyed 3 of the 4 kingdoms. The Kingdom of (NAME) harnessed Steam to make wonderful creations. The Kingdom of (NAME) used Science to create machines that could work for them. The Kingdom of (NAME) worked with magic, in order to summon powerful creatures. The Kingdom of (NAME) used all the kingdoms powers to make powerful creatures known as Guardians, which won the war for them. However, each side was creating a machine that could be used to travel through time and alternate dimensions. The player has to unite the research of the defeated kingdoms in order to find the secrets of Time Travel. [TO BE CONTINUED]
-
-***
-
-We NEED help setting up the story for this game. It's a work in progress, and we are planning BIG. Contact us on our discord channel! The link is on the main page of the wiki.
