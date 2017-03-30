@@ -1,0 +1,2 @@
+# Mechanics
+The mechanics of a game can make or break one and can lead to either a failed release or a major success. In our game the player can walk around and engage in combat, but there is also a functioning economy and [UNFINISHED] 
