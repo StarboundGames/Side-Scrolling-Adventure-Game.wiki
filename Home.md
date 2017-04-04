@@ -1,1 +1,1 @@
-The name "Top-Down-RPG" is just a unofficial name for the game until a better name is devised. The game is still in development so not much has been decided yet. This is also why nothing is in this wiki page. Check back later for updates.
+The entire game is being scrapped for a new and better idea!
